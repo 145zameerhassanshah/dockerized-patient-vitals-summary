@@ -1,5 +1,7 @@
 import csv
 
+import utils.transport
+import utils.session
 CSV_FILE = "patient_vitals.csv"
 
 def load_vitals(filename):
